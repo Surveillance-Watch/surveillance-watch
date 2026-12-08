@@ -1,0 +1,333 @@
+{
+    "bills": [
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-11",
+            "latestAction": {
+                "actionDate": "2025-03-11",
+                "text": "Referred to the Subcommittee on Highways and Transit."
+            },
+            "number": "2088",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Thriving Communities Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2088?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-09-11",
+            "latestAction": {
+                "actionDate": "2026-06-03",
+                "text": "Committee on Indian Affairs. Hearings held."
+            },
+            "number": "2796",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Yuhaaviatam of San Manuel Nation Land Exchange Act",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/2796?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-26",
+            "latestAction": {
+                "actionDate": "2026-06-03",
+                "text": "Committee on Indian Affairs. Hearings held."
+            },
+            "number": "2389",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Quinault Indian Nation Land Transfer Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2389?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-01-07",
+            "latestAction": {
+                "actionDate": "2026-12-02",
+                "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747."
+            },
+            "number": "226",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/226?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-02-12",
+            "latestAction": {
+                "actionDate": "2026-11-18",
+                "text": "Committee on Indian Affairs. Ordered to be reported without amendment favorably."
+            },
+            "number": "3859",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "A bill to amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 with respect to future membership in the Catawba Indian Nation.",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/3859?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-11-19",
+            "latestAction": {
+                "actionDate": "2026-10-05",
+                "actionTime": "16:53:03",
+                "text": "Held at the desk."
+            },
+            "number": "3219",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Albuquerque Indian School Act of 2026",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/3219?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-06-02",
+            "latestAction": {
+                "actionDate": "2025-06-11",
+                "text": "Subcommittee Hearings Held"
+            },
+            "number": "3670",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "IHS Provider Expansion Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/3670?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-12-15",
+            "latestAction": {
+                "actionDate": "2026-11-18",
+                "text": "Committee on Indian Affairs. Ordered to be reported without amendment favorably."
+            },
+            "number": "3475",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "A bill to authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/3475?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-09-18",
+            "latestAction": {
+                "actionDate": "2026-06-03",
+                "text": "Committee on Indian Affairs. Hearings held."
+            },
+            "number": "2871",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Pit River Land Transfer Act of 2025",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/2871?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-04-09",
+            "latestAction": {
+                "actionDate": "2025-04-09",
+                "text": "Read twice and referred to the Committee on Finance."
+            },
+            "number": "1364",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Supporting American Allies Act",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/1364?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-10",
+            "latestAction": {
+                "actionDate": "2025-03-10",
+                "text": "Referred to the House Committee on Energy and Commerce."
+            },
+            "number": "1975",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "BEAD FEE Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/1975?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-05-14",
+            "latestAction": {
+                "actionDate": "2026-09-23",
+                "text": "Committee on Indian Affairs. Hearings held."
+            },
+            "number": "1750",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Poarch Band of Creek Indians Parity Act",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/1750?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-04-14",
+            "latestAction": {
+                "actionDate": "2026-12-02",
+                "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 748."
+            },
+            "number": "2916",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2916?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-01-15",
+            "latestAction": {
+                "actionDate": "2025-01-15",
+                "text": "Referred to the House Committee on Armed Services."
+            },
+            "number": "453",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Religious Insignia on Dog Tags Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/453?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-05-23",
+            "latestAction": {
+                "actionDate": "2025-05-23",
+                "text": "Referred to the House Committee on Armed Services."
+            },
+            "number": "3599",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Joint Reserve Detachment (JRD) Formalization Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/3599?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-01-03",
+            "latestAction": {
+                "actionDate": "2025-01-03",
+                "text": "Referred to the House Committee on Financial Services."
+            },
+            "number": "146",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Prohibition on IOER Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/146?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-01-15",
+            "latestAction": {
+                "actionDate": "2025-01-15",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "448",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Silver Cliff Community Act",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/448?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-27",
+            "latestAction": {
+                "actionDate": "2026-12-02",
+                "text": "Became Public Law No: 119-151."
+            },
+            "number": "2400",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Pit River Land Transfer Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2400?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-03-11",
+            "latestAction": {
+                "actionDate": "2026-11-18",
+                "text": "Committee on Indian Affairs. Ordered to be reported without amendment favorably."
+            },
+            "number": "4053",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "A bill to take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+            "type": "S",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/4053?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-05-29",
+            "latestAction": {
+                "actionDate": "2026-10-20",
+                "text": "Became Public Law No: 119-130."
+            },
+            "number": "3620",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Southcentral Foundation Land Transfer Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-08",
+            "updateDateIncludingText": "2026-12-08",
+            "url": "https://api.congress.gov/v3/bill/119/hr/3620?format=json"
+        }
+    ],
+    "pagination": {
+        "count": 431663,
+        "next": "https://api.congress.gov/v3/bill?sort=updateDate desc&offset=20&limit=20&format=json"
+    },
+    "request": {
+        "contentType": "application/json",
+        "format": "json"
+    }
+}
