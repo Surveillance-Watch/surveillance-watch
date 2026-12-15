@@ -1,0 +1,335 @@
+{
+    "bills": [
+        {
+            "congress": 119,
+            "introducedDate": "2025-07-16",
+            "latestAction": {
+                "actionDate": "2025-07-16",
+                "text": "Referred to the House Committee on Education and Workforce."
+            },
+            "number": "4443",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Asunción Valdivia Heat Illness, Injury, and Fatality Prevention Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/4443?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-05-13",
+            "latestAction": {
+                "actionDate": "2026-09-08",
+                "text": "Placed on the Union Calendar, Calendar No. 698."
+            },
+            "number": "8781",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Title IX Clarification Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/8781?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-11-20",
+            "latestAction": {
+                "actionDate": "2026-11-20",
+                "text": "Placed on the Union Calendar, Calendar No. 783."
+            },
+            "number": "6213",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Heat Workforce Standards Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/6213?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-02-10",
+            "latestAction": {
+                "actionDate": "2025-02-10",
+                "text": "Referred to the House Committee on the Judiciary."
+            },
+            "number": "1173",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Equal Federal Funding for the District of Columbia Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/1173?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-10",
+            "latestAction": {
+                "actionDate": "2025-03-10",
+                "text": "Referred to the House Committee on Education and Workforce."
+            },
+            "number": "1999",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Disclose GIFT Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/1999?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-18",
+            "latestAction": {
+                "actionDate": "2025-03-25",
+                "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 15."
+            },
+            "number": "2193",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "FEHB Protection Act of 2025",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2193?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-12-09",
+            "latestAction": {
+                "actionDate": "2026-12-11",
+                "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6400)"
+            },
+            "number": "6504",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/6504?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-08-06",
+            "latestAction": {
+                "actionDate": "2026-09-23",
+                "text": "Committee on Indian Affairs. Ordered to be reported with an amendment favorably."
+            },
+            "number": "5354",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026",
+            "type": "S",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/s/5354?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Referred to the House Committee on Oversight and Government Reform."
+            },
+            "number": "11413",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Contracting Integrity Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/11413?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Referred to the House Committee on Ways and Means."
+            },
+            "number": "11410",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Bolstering Our Electronics Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/11410?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Referred to the House Committee on Ways and Means."
+            },
+            "number": "11404",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Preventing Tax Fraud and Identity Theft Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/11404?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Placed on the House Calendar, Calendar No. 105."
+            },
+            "number": "1699",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+            "type": "HRES",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hres/1699?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Placed on the House Calendar, Calendar No. 106."
+            },
+            "number": "1700",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+            "type": "HRES",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hres/1700?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Placed on the House Calendar, Calendar No. 104."
+            },
+            "number": "1698",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+            "type": "HRES",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hres/1698?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-03-26",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "actionTime": "17:25:30",
+                "text": "Motion to reconsider laid on the table Agreed to without objection."
+            },
+            "number": "2385",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "CREATE AI Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/2385?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-09-26",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "actionTime": "17:10:25",
+                "text": "Motion to reconsider laid on the table Agreed to without objection."
+            },
+            "number": "5584",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "LIFT AI Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/5584?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-12-14",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "text": "Referred to the House Committee on Financial Services."
+            },
+            "number": "11414",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP's telecommunications coverage, and for other purposes.",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/11414?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-05-14",
+            "latestAction": {
+                "actionDate": "2025-05-14",
+                "text": "Referred to the House Committee on Natural Resources."
+            },
+            "number": "3418",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "Historic Preservation Fund Reauthorization Act",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/3418?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2025-01-09",
+            "latestAction": {
+                "actionDate": "2026-12-14",
+                "actionTime": "19:08:15",
+                "text": "UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the desk. Agreed to without objection."
+            },
+            "number": "255",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/255?format=json"
+        },
+        {
+            "congress": 119,
+            "introducedDate": "2026-10-05",
+            "latestAction": {
+                "actionDate": "2026-10-05",
+                "text": "Referred to the House Committee on Agriculture."
+            },
+            "number": "10749",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "RAISE Act of 2026",
+            "type": "HR",
+            "updateDate": "2026-12-15",
+            "updateDateIncludingText": "2026-12-15",
+            "url": "https://api.congress.gov/v3/bill/119/hr/10749?format=json"
+        }
+    ],
+    "pagination": {
+        "count": 431970,
+        "next": "https://api.congress.gov/v3/bill?sort=updateDate desc&offset=20&limit=20&format=json"
+    },
+    "request": {
+        "contentType": "application/json",
+        "format": "json"
+    }
+}

@@ -46,3 +46,5 @@ Connection timed out after 30001 milliseconds"
 2026-11-24,lawfare_rss,HTTP 403 Forbidden.
 2026-12-01,lawfare_rss,HTTP 403 Forbidden.
 2026-12-08,lawfare_rss,HTTP 403 Forbidden.
+2026-12-15,pclob_reports,HTTP 502 Bad Gateway.
+2026-12-15,lawfare_rss,HTTP 403 Forbidden.
